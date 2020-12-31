@@ -1,1 +1,1 @@
-Welcome to the WidePotions wiki!
+[[Documentation for modders.|For Modders]]
