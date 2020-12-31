@@ -18,7 +18,7 @@ There are two types of wide potions: Simple and Complex. Simple is easy, if your
 
 ### Custom Name and/or Description
 
-If you want your potion to have a custom name and/or description when wide instead of having "Wide" prepended to the name (ex. wide Snecko Oil is called "Grand Snecko Oil") add an entry to your PotionStrings json using the same id as your potion but with `widepotions:` prepended to the id (see example below).
+If you want your potion to have a custom name and/or description when wide instead of having "Wide" prepended to the name (ex. wide Snecko Oil is called "Grand Snecko Oil") add an entry to your PotionStrings json using the same id as your potion but with `widepotions:` prepended to the id ([see example below](#custom-name)).
 
 If you give it a custom description, only the first index of `DESCRIPTIONS` is used and `potency` is passed using `String.format()`.
 
