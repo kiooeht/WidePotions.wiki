@@ -35,7 +35,7 @@ To help test your wide potions, Wide Potions includes a new command for the [Bas
 @Override
 public void receivePostInitialize()
 {
-	if (Loader.isModLoaded("widePotions")) {
+	if (Loader.isModLoaded("widepotions")) {
 		WidePotionsMod.whitelistSimplePotion(MyPotion.POTION_ID);
 		WidePotionsMod.whitelistComplexPotion(MyOtherPotion.POTION_ID, new WideMyOtherPotion());
 	}
